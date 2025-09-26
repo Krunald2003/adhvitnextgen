@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Fixed Navbar Demo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-logo">
+      <img src="C:\Users\HP\Downloads\ad\Adhvit in website\images\beaae4ba-d0d2-4608-8438-3e2c47df9285.jpg" alt="Adhvit Innovations Logo" />
+  </div>
+  <nav class="nav-links">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li class="dropdown">
+        <a href="#">Services <span class="arrow">&#9662;</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="customized-app-development.html"><span class="drop-ico"></span> Customized Application Development</a></li>
+          <li><a href="mobile-app-dev.html"><span class="drop-ico"></span> Mobile application Development</a></li>
+          <li><a href="website-dev.html"><span class="drop-ico"></span> Website development</a></li>
+          <li><a href="integrated.html"><span class="drop-ico"></span> Integrated solution</a></li>
+          <li><a href="data-migration.html"><span class="drop-ico"></span> Data migration</a></li>
+          <li><a href="IT-infrastructure.html"><span class="drop-ico"></span> IT infrastructure</a></li>
+          <li><a href="application-testing.html"><span class="drop-ico"></span> Application Testing</a></li>
+          <li><a href="ITA.css"><span class="drop-ico"></span> Implementation, Training & Acceptance Support</a></li>
+          <li><a href="train-for-healthcare.html"><span class="drop-ico"></span> Training for Healthcare solution</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">Project <span class="arrow">&#9662;</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="hims.html"><span class="drop-ico"></span> HMIS</a></li>
+          <li><a href="doc-management.html"><span class="drop-ico"></span> Document management</a></li>
+          <li><a href="digital-opd-icu.html"><span class="drop-ico"></span> Digital OPD/ Digital ICU</a></li>
+          <li><a href="RIS-LIS.html"><span class="drop-ico"></span> LIS / RIS</a></li>
+          <li><a href="pac.html"><span class="drop-ico"></span> PACs</a></li>
+          <li><a href="material-management-system.html"><span class="drop-ico"></span> Material Management System</a></li>
+          <li><a href="hrms.html"><span class="drop-ico"></span> HRMS</a></li>
+          <li><a href="quality-management-system.html"><span class="drop-ico"></span> Quality management system</a></li>
+          <li><a href="telemedicine.html"><span class="drop-ico"></span> Telemedicine</a></li>
+        </ul>
+      </li>
+      <li><a href="contact-us.html">Get in touch</a></li>
+      <li><a href="career.html" class="active">Career</a></li>
+    </ul>
+  </nav>
+  <div class="nav-action">
+    <a href="#" class="btn-orange">Request for demo</a>
+  </div>
+  <button class="navbar-toggle" id="navbarToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+  </button>
+</header>
+<nav class="nav-mobile" id="navMobile">
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="#" class="mobile-drop-toggle">
+        Services <span class="arrow">&#9662;</span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="customized-app-development.html"><span class="drop-ico"></span> Customized Application Development</a></li>
+        <li><a href="mobile-app-dev.html"><span class="drop-ico"></span> Mobile application Development</a></li>
+        <li><a href="website-dev.html"><span class="drop-ico"></span> Website development</a></li>
+        <li><a href="integrated.html"><span class="drop-ico"></span> Integrated solution</a></li>
+        <li><a href="data-migration.css"><span class="drop-ico"></span> Data migration</a></li>
+        <li><a href="IT-infrastructure.html"><span class="drop-ico"></span> IT infrastructure</a></li>
+        <li><a href="application-testing.html"><span class="drop-ico"></span> Application Testing</a></li>
+        <li><a href="ITA.html"><span class="drop-ico"></span> Implementation, Training & Acceptance Support</a></li>
+        <li><a href="train-for-healthcare.html"><span class="drop-ico"></span> Training for Healthcare solution</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#" class="mobile-drop-toggle">
+        Project <span class="arrow">&#9662;</span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a href="hims.html"><span class="drop-ico"></span> HMIS</a></li>
+        <li><a href="doc-management.html"><span class="drop-ico"></span> Document management</a></li>
+        <li><a href="digital-opd-icu.html"><span class="drop-ico"></span> Digital OPD/ Digital ICU</a></li>
+        <li><a href="RIS-LIS.html"><span class="drop-ico"></span> LIS / RIS</a></li>
+        <li><a href="pac.html"><span class="drop-ico"></span> PACs</a></li>
+        <li><a href="material-management-system.html"><span class="drop-ico"></span> Material Management System</a></li>
+        <li><a href="hrms.html"><span class="drop-ico"></span> HRMS</a></li>
+        <li><a href="quality-management-system.html"><span class="drop-ico"></span> Quality management system</a></li>
+        <li><a href="telemedicine.html"><span class="drop-ico"></span> Telemedicine</a></li>
+      </ul>
+    </li>
+    <li><a href="contact-us.html">Get in touch</a></li>
+    <li><a href="career.html" class="active">Career</a></li>
+    <li><a href="#" class="btn-orange">Request for demo</a></li>
+  </ul>
+</nav>
+<script>
+  // Hamburger toggle for mobile menu
+  document.getElementById('navbarToggle').onclick = function() {
+      document.getElementById('navMobile').classList.toggle('open');
+      this.classList.toggle('open');
+      document.body.classList.toggle('nav-mobile-fixed', this.classList.contains('open'));
+  };
+  // Mobile: Services/Project dropdown toggles
+  document.querySelectorAll('.nav-mobile .mobile-drop-toggle').forEach(function(el) {
+    el.onclick = function(e) {
+      e.preventDefault();
+      var menu = this.parentNode.querySelector('.dropdown-menu');
+      menu.classList.toggle('open');
+      // Only one open at a time:
+      document.querySelectorAll('.nav-mobile .dropdown-menu').forEach(function(other) {
+        if (other !== menu) other.classList.remove('open');
+      });
+    };
+  });
+  // Prevent page scroll when mobile menu open
+  document.addEventListener('click', function(e) {
+    if(!document.getElementById('navbarToggle').classList.contains('open')) {
+      document.body.classList.remove('nav-mobile-fixed');
+    }
+  });
+</script>
+<main style="max-width:1200px;margin:84px auto 0 auto;padding:32px;">
+    <h2>Responsive Navbar Demo</h2>
+    <p>
+      In mobile, dropdown toggle is only by <b>tap/click</b>.<br>
+      The mobile menu is fixed, body cannot scroll when open.
+    </p>
+</main>
+</body>
+</html>

@@ -1,0 +1,236 @@
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: #F8F9FA;
+  color: #1e2833;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 0 32px;
+  height: 64px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.nav-logo img {
+  height: 36px;
+}
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links ul li {
+  margin: 0 16px;
+}
+.nav-links ul li a {
+  text-decoration: none;
+  color: #005188;
+  font-weight: 500;
+  font-size: 16px;
+}
+.nav-links ul li a.active {
+  color: #1283d8;
+  font-weight: 700;
+}
+.nav-action .btn-orange {
+  background: #ff7700;
+  color: #fff;
+  border-radius: 4px;
+  border: none;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+.nav-action .btn-orange:hover {
+  background: #d45d00;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  font-size: 0.93rem;
+  margin: 18px 38px 0 38px;
+  color: #8da5b9;
+}
+.breadcrumb .current {
+  color: #1e2833;
+  font-weight: 600;
+}
+
+/* MAIN SECTION */
+.service-section {
+  max-width: 1200px;
+  margin: 0 auto 22px auto;
+  padding: 0 18px;
+}
+.service-row {
+  display: flex;
+  gap: 34px;
+  margin: 24px 0 18px 0;
+  align-items: flex-start;
+}
+.service-image {
+  flex: 0 0 240px;
+  background: #1283d8;
+  border-radius: 13px;
+  padding: 38px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 220px;
+  max-width: 250px;
+}
+.service-image img {
+  height: 140px;
+}
+.service-desc {
+  flex: 1 1 560px;
+  min-width: 320px;
+}
+.service-desc h1 {
+  color: #1283d8;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+}
+.service-desc p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.service-desc ul {
+  margin: 10px 0 10px 22px;
+}
+.service-desc ul li {
+  font-size: 0.98rem;
+  color: #1e2833;
+  margin-bottom: 5px;
+}
+
+/* Highlighted info box */
+.service-highlight {
+  margin: 28px 0 0 0;
+  background: #1283d8;
+  color: #fff;
+  border-radius: 7px;
+  padding: 24px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.service-highlight .btn-orange {
+  background: #ff7700;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 26px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 12px;
+}
+.service-highlight .btn-orange:hover {
+  background: #d45d00;
+}
+
+/* FOOTER */
+footer {
+  background: #1e2833;
+  color: #fff;
+  padding: 0;
+  font-size: 15px;
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.2fr 1fr 2.2fr;
+  gap: 32px;
+  padding: 38px 32px 0 32px;
+}
+.footer-col h3, .footer-col h4 {
+  color: #ff7700;
+  margin-bottom: 8px;
+  margin-top: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+.footer-brand ul,
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-col ul li, .footer-brand ul li {
+  margin-bottom: 8px;
+}
+.footer-col ul li a {
+  color: #e8f3fd;
+  text-decoration: none;
+  font-size: 15px;
+}
+.footer-contact p {
+  margin: 0 0 10px 0;
+}
+.text-orange {
+  color: #ff7700;
+}
+.footer-bottom {
+  background: #151c22;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .service-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .service-image {
+    max-width: 100%;
+    width: 100%;
+    justify-content: flex-start;
+    margin-bottom: 8px;
+  }
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 14px;
+  }
+  .nav-links ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-links ul li {
+    margin: 6px 0;
+  }
+  .service-section {
+    padding: 0 8px;
+  }
+  .service-highlight {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 22px 14px;
+  }
+  .footer-main {
+    grid-template-columns: 1fr;
+    padding: 24px 12px 0 12px;
+  }
+}
