@@ -6,61 +6,73 @@
     <!-- Inter font from Google Fonts --> 
      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="about.css"> </head>
-       <body>
-<!-- NAVBAR: Place at the top of every page -->
-<header class="navbar">
-    <div class="nav-logo">
-        <!-- Replace with your actual image/logo file -->
-        <img src="C:\Users\HP\Downloads\ad\Adhvit in website\images\mainlogo.png" alt="Adhvit Nextgen Solutions Logo" />
-    </div>
-    <nav class="nav-links">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="project.html">Project</a></li>
-            <li><a href="contact.html">Get in touch</a></li>
-            <li><a href="career.html">Career</a></li>
-        </ul>
-    </nav>
-    <div class="nav-action">
-        <a href="demo.html" class="btn-orange">Request for demo</a>
-    </div>
-    <!-- Hamburger for mobile -->
-    <button class="navbar-toggle" id="navbarToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-    <!-- Responsive mobile nav -->
-<nav class="nav-mobile" id="navMobile">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="project.html">Project</a></li>
-        <li><a href="contact.html">Get in touch</a></li>
-        <li><a href="career.html">Career</a></li>
-        <li><a href="demo.html" class="btn-orange">Request for demo</a></li>
-    </ul>
-</nav>
-<script>
-    // Mobile nav open/close
-    document.getElementById('navbarToggle').onclick = function() {
-        document.getElementById('navMobile').classList.toggle('open');
-        this.classList.toggle('open');
-    }
-</script>
-</header>
-
+      <link rel="shortcut icon" href="images/mainlogo.png" type="image/x-icon">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
+   <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="images/mainlogo.png" alt="Adhvit nextgen Logo">
+      <span class="nav-brand-name">Adhvit Nextgen Solutions</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <!-- Service Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="service.html" id="serviceDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Service</a>
+          <ul class="dropdown-menu" aria-labelledby="serviceDropdown">
+            <li><a class="dropdown-item" href="customized-app-development.html">Customized App Development</a></li>
+            <li><a class="dropdown-item" href="integrated.html">Integrated Solutions</a></li>
+            <li><a class="dropdown-item" href="mobile-app-dev.html">Mobile App Development</a></li>
+            <li><a class="dropdown-item" href="data-migration.html">Data Migration</a></li>
+            <li><a class="dropdown-item" href="application-testing.html">Application Testing</a></li>
+            <li><a class="dropdown-item" href="IT-infrastructure.html">IT-Infrastructure</a></li>
+            <li><a class="dropdown-item" href="ITA.html">Implementation, Training & Acceptance Support</a></li>
+            <li><a class="dropdown-item" href="train-for-healthcare.html">Training for our Healthcare Solution</a></li>
+            <li><a class="dropdown-item" href="website-dev.html">Website Development</a></li>
+          </ul>
+        </li>
+        <!-- Project Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="project.html" id="projectDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Project</a>
+          <ul class="dropdown-menu" aria-labelledby="projectDropdown">
+            <li><a class="dropdown-item" href="hims.html">HMIS</a></li>
+            <li><a class="dropdown-item" href="doc-management.html">Doc Management</a></li>
+            <li><a class="dropdown-item" href="digital-opd-icu.html">Digital OPD/ICU</a></li>
+            <li><a class="dropdown-item" href="RIS-LIS.html">LIS/RIS</a></li>
+            <li><a class="dropdown-item" href="pac.html">PACS</a></li>
+            <li><a class="dropdown-item" href="material-management-system.html">Material Management System</a></li>
+            <li><a class="dropdown-item" href="hrms.html">HRMS</a></li>
+            <li><a class="dropdown-item" href="quality-management-system.html">Quality & Patient Safety</a></li>
+            <li><a class="dropdown-item" href="telemedicine.html">Tele Medicine</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="getintouch.html">Get in Touch</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+      </ul>
+      <a href="getintouch.html" class="demo-btn">Request for Demo</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Bootstrap 5 JS bundle (Required for navbar toggling and dropdowns) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <!-- About Section Intro -->
     <section class="about-intro">
         <h1>About us</h1>
         <div class="about-logo-banner">
             <!-- Replace src with your actual logo -->
-            <img src="logo-banner.png" alt="Adhvit Nextgen Solution Logo Banner">
+            <img src="images/mainlogo.png" alt="Adhvit Nextgen Solution Logo Banner">
             <h2>Adhvit Nextgen Soution </h2>
         </div>
         <div class="about-desc">
@@ -92,24 +104,28 @@
         <div class="objectives-row cards">
             <div class="objective-card">
                 <!-- Icon placeholder -->
-                <h5>Our Approach</h5>
+                 <img src="images/our-approach.png" alt="our-approach">
+                <h5 class="objective-title">Our Approach</h5>
                 <p>
                     Our approach involves leveraging our industry knowledge, accumulated expertise, technological capabilities, and a range of offerings to discern emerging business and technology trends. We then create tailored solutions that address the specific needs of the increasingly competitive market.
                 </p>
             </div>
             <div class="objective-card">
+                <img src="images/our expertise.png" alt="our-expertise">
                 <h5>Our Expertise</h5>
                 <p>
                     Through the development of customized solutions for the Healthcare Industry, we have enabled our clients to harness the full benefits of cutting-edge software technologies. Our endeavors revolve around the conception, design, development, and re-engineering of web-based businesses. Our portfolio encompasses managed IT services, application software development and maintenance, as well as IT consulting.
                 </p>
             </div>
             <div class="objective-card">
+                <img src="images/complete health suite.png" alt="healthcare">
                 <h5>Complete Healthcare suite</h5>
                 <p>
                     Among our notable products are SIRA Hospital Information Management System, SIRA Investigation Management System, SIRA Electronic Medical Records, SIRA Human Resource Management System, SIRA Inventory Management System, SIRA Asset Management System, SIRA PACs, and many more.
                 </p>
             </div>
             <div class="objective-card">
+                <img src="images/Feature products.png" alt="feature-products">
                 <h5>Featured Products</h5>
                 <p>
                     Our Products include: SIRA Hospital Management System, SIRA Human Resource Management System, SIRA Inventory Management System, SIRA Asset Management System, SIRA PACs and many more.
@@ -117,24 +133,48 @@
             </div>
         </div>
     </section>
-    <!-- Footer -->
+<!-- Connect Us -->
+<section class="connect">
+    <!-- Certifications (ISO) -->
+<section class="certifications">
+    <div class="cert-card">
+        <img src="images/iso-27001.png" alt="ISO 27001">
+    </div>
+    <div class="cert-card">
+        <img src="images/iso-9001.png" alt="ISO 9001">
+    </div>
+    <div class="connect-us-content">
+<h2>Connect us</h2>
+    <p>Let’s connect and build something great</p>
+    </div>
+    
+   <form id="contactForm" class="contact-form" action="https://getform.io/f/apjzydpa" method="POST">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="demo-btn">Submit</button>
+    </form>
+
+</section>
+
+<!-- Footer -->
 <footer>
     <div class="footer-main">
         <div class="footer-col footer-brand">
             <h3>Adhvit Nextgen Solutions</h3>
-            <p>Adhviit Innovations is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
+            <p>Adhviit Nextgen Solutions is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
             <ul>
-                <li>0224 60883369</li>
+                <li>+91 7200570000</li>
                 <li>info@adhvitnextgen.com</li>
             </ul>
         </div>
         <div class="footer-col">
             <h4>Quick Link</h4>
             <ul>
-                <li><a href="home.html">Home</a></li>
+                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="contact-us.html">Get in touch</a></li>
+                <li><a href="getintouch.html">Get in touch</a></li>
                 <li><a href="career.html">Career</a></li>
+                <li><a href="service.html">Services</a></li> 
+                <li><a href="project.html">Projects</a></li>
                 <li><a href="#">Terms of service</a></li>
                 <li><a href="#">Privacy Policy</a></li>
             </ul>
@@ -149,7 +189,7 @@
                 <li><a href="data-migration.html"> Data migration</a></li>
                 <li><a href="application-testing.html"> Application Testing</a></li>
                 <li><a href="ITA.html"> Implementation, Training and Acceptance Support</a></li>
-                <li><a href="train-for-healthcare.html">Training for Healthcare</a></li>
+                <li><a href="train-for-healthcare.html">Training for healthcare solutions</a></li>
             </ul>
             </ul>
         </div>
@@ -168,10 +208,10 @@
             </ul>
         </div>
         <div class="footer-col footer-contact">
-            <h4>Mumbai</h4>
-            <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
             <h4>Hyderabad</h4>
             <p>1st Floor,Khaitar House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
+            <h4>Mumbai</h4>
+            <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
             <h4>UAE</h4>
             <p>Dubai Silicon Oasis, DDP, Buliding A2, Dubai,United Arab Emirates</p>
             <h4>Africa</h4>

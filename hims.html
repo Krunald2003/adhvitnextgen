@@ -1,34 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hospital management information system ( HMIS )</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="hmis.css">
-</head>
-<body>
-    <!-- Header / Navbar -->
-    <header class="navbar">
-        <div class="nav-logo">
-            <img src="logo-placeholder.png" alt="Adhvit Nextgen Solutions Logo">
-        </div>
-        <nav class="nav-links">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li class="dropdown"><a href="#" class="active">Services</a></li>
-                <li class="dropdown"><a href="#">Project</a></li>
-                <li><a href="#">Get in touch</a></li>
-                <li><a href="#">Career</a></li>
-            </ul>
-        </nav>
-        <div class="nav-action">
-            <a href="#" class="btn-orange">Request for demo</a>
-        </div>
-    </header>
+ <html lang="en">
+   <head> 
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>HIMS</title> 
+    <!-- Inter font from Google Fonts --> 
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="hims.css"> </head>
+      <link rel="shortcut icon" href="images/mainlogo.png" type="adhvitnextgen">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Breadcrumb -->
+    
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="images/mainlogo.png" alt="Adhvit nextgen Logo">
+      <span class="nav-brand-name">Adhvit Nextgen Solutions</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <!-- Service Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="service.html" id="serviceDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Service</a>
+          <ul class="dropdown-menu" aria-labelledby="serviceDropdown">
+            <li><a class="dropdown-item" href="customized-app-development.html">Customized App Development</a></li>
+            <li><a class="dropdown-item" href="integrated.html">Integrated Solutions</a></li>
+            <li><a class="dropdown-item" href="mobile-app-dev.html">Mobile App Development</a></li>
+            <li><a class="dropdown-item" href="data-migration.html">Data Migration</a></li>
+            <li><a class="dropdown-item" href="application-testing.html">Application Testing</a></li>
+            <li><a class="dropdown-item" href="IT-infrastructure.html">IT-Infrastructure</a></li>
+            <li><a class="dropdown-item" href="ITA.html">Implementation, Training & Acceptance Support</a></li>
+            <li><a class="dropdown-item" href="train-for-healthcare.html">Training for our Healthcare Solution</a></li>
+            <li><a class="dropdown-item" href="website-dev.html">Website Development</a></li>
+          </ul>
+        </li>
+        <!-- Project Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="project.html" id="projectDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Project</a>
+          <ul class="dropdown-menu" aria-labelledby="projectDropdown">
+            <li><a class="dropdown-item" href="hims.html">HMIS</a></li>
+            <li><a class="dropdown-item" href="doc-management.html">Doc Management</a></li>
+            <li><a class="dropdown-item" href="digital-opd-icu.html">Digital OPD/ICU</a></li>
+            <li><a class="dropdown-item" href="RIS-LIS.html">LIS/RIS</a></li>
+            <li><a class="dropdown-item" href="pac.html">PACS</a></li>
+            <li><a class="dropdown-item" href="material-management-system.html">Material Management System</a></li>
+            <li><a class="dropdown-item" href="hrms.html">HRMS</a></li>
+            <li><a class="dropdown-item" href="quality-management-system.html">Quality & Patient Safety</a></li>
+            <li><a class="dropdown-item" href="telemedicine.html">Tele Medicine</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="getintouch.html">Get in Touch</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+      </ul>
+      <a href="getintouch.html" class="demo-btn">Request for Demo</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Bootstrap 5 JS bundle (Required for navbar toggling and dropdowns) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Breadcrumb -->
     <div class="breadcrumb">
         <span>Solution / </span>
         <span class="current">Hospital management information system (HMIS)</span>
@@ -39,11 +80,11 @@
         <h1>Hospital management information system ( HMIS )</h1>
         <h2 class="hmis-desc-sub">Centralize patient records, automate clinical & admin workflows for safer, faster care</h2>
         <div class="hmis-request">
-            <a href="#" class="btn-orange-outline">Request for demo</a>
+            <a href="getintouch.html" class="btn-outline">Request for demo</a>
         </div>
         <div class="hmis-hero-img">
             <!-- Replace src with your actual hero illustration -->
-            <img src="hmis-hero-img.png" alt="HMIS System Illustration">
+            <img src="images/HMIS.png" alt="HMIS System Illustration">
         </div>
         <div class="hmis-desc">
             <p>
@@ -63,148 +104,148 @@
             <div class="hmis-product-grid">
                 <!-- Example -->
                 <div class="hmis-product">
-                    <img src="icon-mastersetup.png" alt="Master setup management">
+                    <img src="images/master.png" alt="Master setup management">
                     <span>Master setup management</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-bloodbank.png" alt="Blood Bank">
+                    <img src="images/blood-bank.png" alt="Blood Bank">
                     <span>Blood Bank</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-cardiology.png" alt="Cardiology information system">
+                    <img src="images/cardio.png" alt="Cardiology information system">
                     <span>Cardiology information system</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-cashier.png" alt="Cashier">
+                    <img src="images/cashier.png" alt="Cashier">
                     <span>Cashier</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Casualty">
+                    <img src="images/casualty.png" alt="Casualty">
                     <span>Casualty</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Cathlab">
+                    <img src="images/cath" alt="Cathlab">
                     <span>Cathlab</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Discharge">
+                    <img src="images/discharge.png" alt="Discharge">
                     <span>Discharge</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Doctor acco">
+                    <img src="images/doctor-accounting.png" alt="Doctor acco">
                     <span>Doctor accounting</span>
 
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Doctor Desk">
+                    <img src="images/doctor-desk.png" alt="Doctor Desk">
                     <span>Doctor Deck</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="EMR">
+                    <img src="images/emr.png" alt="EMR">
                     <span>EMR</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Feedback">
+                    <img src="images/feedback.png" alt="Feedback">
                     <span>Feedback</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="maintenance">
+                    <img src="images/maintenance.png" alt="maintenance">
                     <span>maintenance</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="LIS">
+                    <img src="images/lis-product.png" alt="LIS">
                     <span>LIS</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="MIS">
+                    <img src="images/mis.png" alt="MIS">
                     <span>MIS</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="MRD">
+                    <img src="images/mrd.png" alt="MRD">
                     <span>MRD</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Nuclear">
+                    <img src="images/nuclear.png" alt="Nuclear">
                     <span>Nuclear</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Onocology">
+                    <img src="images/oncology.png" alt="Onocology">
                     <span>Oncology</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Quality">
+                    <img src="images/quality.png" alt="Quality">
                     <span>Quality</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="administration">
+                    <img src="images/administration.png" alt="administration">
                     <span>administration</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="RIS">
+                    <img src="images/ris.png" alt="RIS">
                     <span>RIS</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Recepetion">
+                    <img src="images/reception.png" alt="Recepetion">
                     <span>Recepetion</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Ward">
+                    <img src="images/ward.png" alt="Ward">
                     <span>Ward</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="IVF">
+                    <img src="images/ivf.png" alt="IVF">
                     <span>IVF</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Triage">
+                    <img src="images/triage.png" alt="Triage">
                     <span>Triage</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="LMS">
+                    <img src="images/lms.png" alt="LMS">
                     <span>LMS</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Consigment">
+                    <img src="images/consigment.png" alt="Consigment">
                     <span>Consigment</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Inventory">
+                    <img src="images/inventory.png" alt="Inventory">
                     <span>Inventory</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="User">
+                    <img src="images/user.png" alt="User">
                     <span>User</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Employee">
+                    <img src="images/employee.png" alt="Employee">
                     <span>Employee</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Dental">
+                    <img src="images/dental.png" alt="Dental">
                     <span>Dental</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Authoriazation">
+                    <img src="images/authorization.png" alt="Authoriazation">
                     <span>Authoriazation</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Document">
+                    <img src="images/documentation.png" alt="Document">
                     <span>Document</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Health">
+                    <img src="images/health.png" alt="Health">
                     <span>Health</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="OPD">
+                    <img src="images/opd.png" alt="OPD">
                     <span>OPD</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="OT">
+                    <img src="images/ot.png" alt="OT">
                     <span>OT</span>
                 </div>
                 <div class="hmis-product">
-                    <img src="icon-casualty.png" alt="Conset">
+                    <img src="images/conset.png" alt="Conset">
                     <span>Conset</span>
                 </div>
                 
@@ -214,28 +255,31 @@
             <span>
                 Our SIRA HMIS software is easy to use and eliminates error caused by handwriting. New technology computer systems give perfect performance to pull up information from server or cloud servers.
             </span>
-            <a href="#" class="btn-orange">Request for demo</a>
+            <a href="getintouch.html" class="btn-orange">Request for demo</a>
         </div>
     </main>
 
-    <!-- Footer -->
-  <footer>
+</body>
+<!-- Footer -->
+<footer>
     <div class="footer-main">
         <div class="footer-col footer-brand">
             <h3>Adhvit Nextgen Solutions</h3>
-            <p>Adhviit Innovations is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
+            <p>Adhviit Nextgen Solutions is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
             <ul>
-                <li>0224 60883369</li>
+                <li>+91 7200570000</li>
                 <li>info@adhvitnextgen.com</li>
             </ul>
         </div>
         <div class="footer-col">
             <h4>Quick Link</h4>
             <ul>
-                <li><a href="home.html">Home</a></li>
+                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="contact-us.html">Get in touch</a></li>
+                <li><a href="getintouch.html">Get in touch</a></li>
                 <li><a href="career.html">Career</a></li>
+                <li><a href="service.html">Services</a></li> 
+                <li><a href="project.html">Projects</a></li>
                 <li><a href="#">Terms of service</a></li>
                 <li><a href="#">Privacy Policy</a></li>
             </ul>
@@ -250,7 +294,7 @@
                 <li><a href="data-migration.html"> Data migration</a></li>
                 <li><a href="application-testing.html"> Application Testing</a></li>
                 <li><a href="ITA.html"> Implementation, Training and Acceptance Support</a></li>
-                <li><a href="train-for-healthcare.html">Training for Healthcare</a></li>
+                <li><a href="train-for-healthcare.html">Training for healthcare solutions</a></li>
             </ul>
             </ul>
         </div>
@@ -269,10 +313,11 @@
             </ul>
         </div>
         <div class="footer-col footer-contact">
+            <h4>Hyderabad</h4>
+            <p>1st Floor,Adhitya
+                 House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
             <h4>Mumbai</h4>
             <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
-            <h4>Hyderabad</h4>
-            <p>1st Floor,Khaitar House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
             <h4>UAE</h4>
             <p>Dubai Silicon Oasis, DDP, Buliding A2, Dubai,United Arab Emirates</p>
             <h4>Africa</h4>

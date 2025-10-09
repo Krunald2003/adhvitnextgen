@@ -1,152 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Migration</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="data-migration.css">
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Data - Migration</title>
+  <!-- Inter font from Google Fonts --> 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="data-migration.css">
+  <link rel="shortcut icon" href="images/mainlogo.png" type="image/x-icon">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
 </head>
 <body>
-    <!-- Header / Navbar -->
-    <header class="navbar">
-        <div class="nav-logo">
-            <!-- Replace src with your local logo file -->
-            <img src="logo-placeholder.png" alt="Adhvit Nextgen Solutions Logo">
-        </div>
-        <nav class="nav-links">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li class="dropdown">
-                    <a href="#" class="active">Services</a>
-                </li>
-                <li class="dropdown">
-                    <a href="#">Project</a>
-                </li>
-                <li><a href="#">Get in touch</a></li>
-                <li><a href="#">Career</a></li>
-            </ul>
-        </nav>
-        <div class="nav-action">
-            <a href="#" class="btn-orange">Request for demo</a>
-        </div>
-    </header>
-    
-    <!-- Breadcrumb -->
-    <div class="breadcrumb">
-        <span>Service / </span><span class="current">Data migration</span>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="images/mainlogo.png" alt="Adhvit nextgen Logo">
+      <span class="nav-brand-name">Adhvit Nextgen Solutions</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <!-- Service Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="service.html" id="serviceDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Service</a>
+          <ul class="dropdown-menu" aria-labelledby="serviceDropdown">
+            <li><a class="dropdown-item" href="customized-app-development.html">Customized App Development</a></li>
+            <li><a class="dropdown-item" href="integrated.html">Integrated Solutions</a></li>
+            <li><a class="dropdown-item" href="mobile-app-dev.html">Mobile App Development</a></li>
+            <li><a class="dropdown-item" href="data-migration.html">Data Migration</a></li>
+            <li><a class="dropdown-item" href="application-testing.html">Application Testing</a></li>
+            <li><a class="dropdown-item" href="IT-infrastructure.html">IT-Infrastructure</a></li>
+            <li><a class="dropdown-item" href="ITA.html">Implementation, Training & Acceptance Support</a></li>
+            <li><a class="dropdown-item" href="train-for-healthcare.html">Training for our Healthcare Solution</a></li>
+            <li><a class="dropdown-item" href="website-dev.html">Website Development</a></li>
+          </ul>
+        </li>
+        <!-- Project Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="project.html" id="projectDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Project</a>
+          <ul class="dropdown-menu" aria-labelledby="projectDropdown">
+            <li><a class="dropdown-item" href="hims.html">HMIS</a></li>
+            <li><a class="dropdown-item" href="doc-management.html">Doc Management</a></li>
+            <li><a class="dropdown-item" href="digital-opd-icu.html">Digital OPD/ICU</a></li>
+            <li><a class="dropdown-item" href="RIS-LIS.html">LIS/RIS</a></li>
+            <li><a class="dropdown-item" href="pac.html">PACS</a></li>
+            <li><a class="dropdown-item" href="material-management-system.html">Material Management System</a></li>
+            <li><a class="dropdown-item" href="hrms.html">HRMS</a></li>
+            <li><a class="dropdown-item" href="quality-management-system.html">Quality & Patient Safety</a></li>
+            <li><a class="dropdown-item" href="telemedicine.html">Tele Medicine</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="getintouch.html">Get in Touch</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+      </ul>
+      <a href="getintouch.html" class="demo-btn">Request for Demo</a>
     </div>
-    
-    <!-- Main Section -->
-    <main class="service-section">
-        <div class="service-row">
-            <div class="service-image">
-                <!-- Replace src with your image file -->
-                <img src="data-migration-illustration.png" alt="Data Migration Illustration">
-            </div>
-            <div class="service-desc">
-                <h1>Data migration</h1>
-                <p>
-                    Data migration is the process of selecting, preparing, extracting, and transforming data and permanently transferring it from one computer storage system to another. Data migration is a common IT activity. However, data assets may exist in many different states and locations, which makes some migration projects more complex and technically challenging than others. Examples of data assets include:
-                </p>
-                <ul>
-                    <li>Unorganized assortments of files stored across many different devices.</li>
-                    <li>Applications, operating systems, and environments.</li>
-                    <li>Relational databases like SQL Server, MySQL, PostgreSQL, and MariaDB.</li>
-                    <li>Unstructured databases such as MongoDB, Azure Cosmos DB, DocumentDB, Cassandra, Couchbase.</li>
-                    <li>Data lakes, data blobs, and entire datacenters. As a result, data migration projects require planning, Data-Migration, and Post Data-Migration &amp; Data Synchronization to ensure their success.</li>
-                </ul>
-                <div class="migration-tabs">
-                    <button class="tab active">Planning</button>
-                    <button class="tab">Migration</button>
-                    <button class="tab">Post - migration</button>
-                    <button class="tab">Data synchronization</button>
-                </div>
-                <p>
-                    The data, applications, etc., will be migrated are selected based on business, project, and technical requirements and dependencies. Hardware and bandwidth requirements are analyzed. Feasible migration and back-out scenarios are developed, as well as the associated tests, automation scripts, mappings, and procedures. Data cleansing and transformation requirements are also gauged for data formats to improve data quality and to eliminate redundant or obsolete information. Migration architecture is decided on and developed, any necessary software licenses are obtained, and change management processes are started.
-                </p>
-                <ul>
-                    <li>Evaluation of data source and target systems</li>
-                    <li>Solution design</li>
-                    <li>Plan budgets Building and Testing</li>
-                    <li>Building and Testing</li>
-                    <li>Data Backup</li>
-                </ul>
-            </div>
+  </div>
+</nav>
+
+<!-- Bootstrap 5 JS bundle (Required for navbar toggling and dropdowns) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <span>Service / </span>
+    <span class="current">Data migration</span>
+  </div>
+
+  <!-- Main Section -->
+  <main class="service-section">
+    <div class="service-row">
+      <div class="service-image">
+        <img src="images/data migration.png" alt="Data Migration Illustration">
+      </div>
+      <div class="service-desc">
+        <h1>Data Migration</h1>
+        <p>
+          Data migration is the process of selecting, preparing, extracting, transforming, and permanently transferring data from one computer storage system to another. It is a common IT activity but can be complex due to varied data sources and requirements, including files, databases, environments, and data centers. Every migration project requires detailed planning and execution to ensure success across each phase.
+        </p>
+        <ul>
+          <li>Unorganized assortments of files stored across many different devices.</li>
+          <li>Applications, operating systems, and environments.</li>
+          <li>Relational databases like SQL Server, MySQL, PostgreSQL, and MariaDB.</li>
+          <li>Unstructured databases such as MongoDB, Azure Cosmos DB, DocumentDB, Cassandra, Couchbase.</li>
+          <li>Data lakes, blobs, and entire datacenters.</li>
+        </ul>
+        <!-- TABS -->
+        <div class="support-tabs">
+          <button class="tab active" onclick="showTab('planning')">Planning</button>
+          <button class="tab" onclick="showTab('migration')">Migration</button>
+          <button class="tab" onclick="showTab('postmigration')">Post-Migration</button>
+          <button class="tab" onclick="showTab('synchronization')">Data Synchronization</button>
         </div>
-        <div class="service-highlight">
-            <span>
-                Our Website application development serves creating interactive and dynamic web-based software that can perform a wide range of functions and tasks.
-            </span>
-            <a href="#" class="btn-orange">Request for demo</a>
+
+        <!-- TAB CONTENT -->
+        <div id="planning" class="tab-content" style="display:block;">
+          <h2>Planning</h2>
+          <p>
+            The planning phase assesses data, applications, and systems to be migrated based on business, project, and technical requirements. Hardware and bandwidth are evaluated; feasible migration and back-out scenarios are developed, along with automation scripts and test plans. Data cleansing and transformation needs are determined to improve data quality and eliminate obsolete information. Architecture, licenses, and change management procedures are established.
+          </p>
+          <ul>
+            <li>Evaluation of data source and target systems</li>
+            <li>Solution design</li>
+            <li>Planning budgets</li>
+            <li>Building and testing migration tools/scripts</li>
+            <li>Data backup strategy</li>
+          </ul>
         </div>
-    </main>
-    
-    <!-- Footer -->
-<footer>
+
+        <div id="migration" class="tab-content" style="display:none;">
+          <h2>Migration</h2>
+          <p>
+            Migration involves actual data extraction and loading (the E and L of ETL). It may happen in phases or all at once, based on the migration strategy and data volume. The process must be monitored in real time for accuracy, with regular auditing and frequent testing to ensure data integrity. Hardware and software requirements are validated, and procedures are customized as needed for the organization.
+          </p>
+          <ul>
+            <li>Data extraction (from legacy systems)</li>
+            <li>Data loading (to target systems)</li>
+            <li>Testing for service availability (big-bang vs. phased migration)</li>
+            <li>Implementation monitoring and auditing</li>
+            <li>Pre-validation and post-import checks</li>
+          </ul>
+        </div>
+
+        <div id="postmigration" class="tab-content" style="display:none;">
+          <h2>Post-Migration</h2>
+          <p>
+            After migration, the results are verified to ensure accurate, complete data and to confirm new system support. Sometimes, a parallel run of both systems may be needed to identify issues and prevent data loss. Documentation and final reports are generated, systems are decommissioned, and the migration is officially closed out.
+          </p>
+          <ul>
+            <li>Run source and destination systems in parallel</li>
+            <li>Verification of completeness and accuracy</li>
+            <li>Identify and troubleshoot discrepancies</li>
+            <li>Generate detailed migration reports</li>
+            <li>Official close-out and decommissioning of legacy system</li>
+          </ul>
+        </div>
+
+        <div id="synchronization" class="tab-content" style="display:none;">
+          <h2>Data Synchronization</h2>
+          <p>
+            Data synchronization ensures data stays accurate, secure, compliant, and consistent across all platforms, teams, and customer touchpoints. Synchronization includes local device alignment and remote network syncing, with a focus on data cleaning, deduplication, and real-time consistency.
+          </p>
+          <ul>
+            <li>Continuous congruence between source and endpoint data</li>
+            <li>Real-time propagation of any data changes</li>
+            <li>Securing and managing quality data</li>
+            <li>Quality Data Management and harmonization</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-highlight">
+      <span>
+        Our website application development delivers interactive, dynamic solutions for your IT and business needs.
+      </span>
+      <a href="getintouch.html" class="btn-orange">Request for demo</a>
+    </div>
+  </main>
+
+  <!-- TAB SWITCHING SCRIPT -->
+  <script>
+    function showTab(tab) {
+      // Hide all tab-content
+      document.querySelectorAll('.tab-content').forEach(function(el) {
+        el.style.display = 'none';
+      });
+      // Remove .active class from all tabs
+      document.querySelectorAll('.support-tabs .tab').forEach(function(el) {
+        el.classList.remove('active');
+      });
+      // Show the selected tab
+      document.getElementById(tab).style.display = 'block';
+      // Activate the clicked tab
+      const tabNames = ['planning','migration','postmigration','synchronization'];
+      document.querySelectorAll('.support-tabs .tab')[tabNames.indexOf(tab)].classList.add('active');
+    }
+  </script>
+
+  <!-- Footer -->
+  <footer>
     <div class="footer-main">
-        <div class="footer-col footer-brand">
-            <h3>Adhvit Nextgen Solutions</h3>
-            <p>Adhviit Innovations is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
-            <ul>
-                <li>0224 60883369</li>
-                <li>info@adhvitnextgen.com</li>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Quick Link</h4>
-            <ul>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact-us.html">Get in touch</a></li>
-                <li><a href="career.html">Career</a></li>
-                <li><a href="#">Terms of service</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Our Services</h4>
-            <ul>
-               <li><a href="customized-app-development.html">Customized mobile app</a></li>
-                <li><a href="mobile-app-dev.html">Mobile app development</a></li>
-                <li><a href="website-dev.html"> Web development</a></li>
-                <li><a href="integrated.html">Integrated solutions</a></li>
-                <li><a href="data-migration.html"> Data migration</a></li>
-                <li><a href="application-testing.html"> Application Testing</a></li>
-                <li><a href="ITA.html"> Implementation, Training and Acceptance Support</a></li>
-                <li><a href="train-for-healthcare.html">Training for Healthcare</a></li>
-            </ul>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Project</h4>
-            <ul>
-                <li><a href="hims.html">HMIS</a></li>
-                <li><a href="doc-management.html">Document Management</a></li>
-                <li><a href="digital-opd-icu.html">Digital OPD/ICU</a></li>
-                <li><a href="RIS-LIS.html">LIS/ RIS</a></li>
-                <li><a href="pac.html">PACS</a></li>
-                <li><a href="material-management-system.html">Material Management system</a></li>
-                <li><a href="hrms.html">HRMS</a></li>
-                <li><a href="quality-management-system.html">Quality and patient safety</a></li>
-                <li><a href="telemedicine.html">Tele Medicine</a></li>
-            </ul>
-        </div>
-        <div class="footer-col footer-contact">
-            <h4>Mumbai</h4>
-            <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
-            <h4>Hyderabad</h4>
-            <p>1st Floor,Khaitar House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
-            <h4>UAE</h4>
-            <p>Dubai Silicon Oasis, DDP, Buliding A2, Dubai,United Arab Emirates</p>
-            <h4>Africa</h4>
-            <p>604, 6th Floor,Kimathi Street Nairobi,Kenya</p>
-        </div>
+      <div class="footer-col footer-brand">
+        <h3>Adhvit Nextgen Solutions</h3>
+        <p>Adhvit Nextgen Solutions is a premium software development company with a strong focus on delivering exceptional applications and innovative products</p>
+        <ul>
+          <li>+91 7200570000</li>
+          <li>info@adhvitnextgen.com</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Link</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="getintouch.html">Get in touch</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="customized-app-development.html">Customized mobile app</a></li>
+          <li><a href="mobile-app-dev.html">Mobile app development</a></li>
+          <li><a href="website-dev.html"> Web development</a></li>
+          <li><a href="integrated.html">Integrated solutions</a></li>
+          <li><a href="data-migration.html"> Data migration</a></li>
+          <li><a href="application-testing.html"> Application Testing</a></li>
+          <li><a href="ITA.html"> Implementation, Training and Acceptance Support</a></li>
+          <li><a href="train-for-healthcare.html">Training for healthcare solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Project</h4>
+        <ul>
+          <li><a href="hims.html">HMIS</a></li>
+          <li><a href="doc-management.html">Document Management</a></li>
+          <li><a href="digital-opd-icu.html">Digital OPD/ICU</a></li>
+          <li><a href="RIS-LIS.html">LIS/ RIS</a></li>
+          <li><a href="pac.html">PACS</a></li>
+          <li><a href="material-management-system.html">Material Management system</a></li>
+          <li><a href="hrms.html">HRMS</a></li>
+          <li><a href="quality-management-system.html">Quality and patient safety</a></li>
+          <li><a href="telemedicine.html">Tele Medicine</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Hyderabad</h4>
+        <p>1st Floor, Adhitya House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
+        <h4>Mumbai</h4>
+        <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
+        <h4>UAE</h4>
+        <p>Dubai Silicon Oasis, DDP, Building A2, Dubai, United Arab Emirates</p>
+        <h4>Africa</h4>
+        <p>604, 6th Floor, Kimathi Street Nairobi, Kenya</p>
+      </div>
     </div>
     <div class="footer-bottom">
-        <small>© 2023 Copyright <span class="text-orange">Adhvit Nextgen Solutions</span>, All Rights Reserved</small>
+      <small>© 2023 Copyright <span class="text-orange">Adhvit Nextgen Solutions</span>, All Rights Reserved</small>
     </div>
-</footer>
+  </footer>
 </body>
 </html>

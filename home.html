@@ -1,248 +1,142 @@
 <!DOCTYPE html>
- <html lang="en">
-   <head> 
-    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Home</title> 
-    <!-- Inter font from Google Fonts --> 
-     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-      <link rel="stylesheet" href="home.css"> </head>
-       <body>
-<!-- NAVBAR: Place at the top of every page -->
-<header class="navbar">
-    <div class="nav-logo">
-        <!-- Replace with your actual image/logo file -->
-        <img src="C:\Users\HP\Downloads\ad\Adhvit in website\images\beaae4ba-d0d2-4608-8438-3e2c47df9285.jpg" alt="Adhvit Nextgen Solutions Logo" />
-    </div>
-    <nav class="nav-links">
-        <ul>
-        <li><a href="home.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Projects</a></li>
-                <li><a href="contact-us.html">Get in touch</a></li>
-                <li><a href="#">Career</a></li>
-                <li><a href="#">Terms of service</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-        </ul>
-    </nav>
-    <div class="nav-action">
-        <a href="demo.html" class="btn-orange">Request for demo</a>
-    </div>
-    <!-- Hamburger for mobile -->
-    <button class="navbar-toggle" id="navbarToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-    <!-- Responsive mobile nav -->
-<nav class="nav-mobile" id="navMobile">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="project.html">Project</a></li>
-        <li><a href="contact.html">Get in touch</a></li>
-        <li><a href="career.html">Career</a></li>
-        <li><a href="demo.html" class="btn-orange">Request for demo</a></li>
-    </ul>
-</nav>
-<script>
-    // Mobile nav open/close
-    document.getElementById('navbarToggle').onclick = function() {
-        document.getElementById('navMobile').classList.toggle('open');
-        this.classList.toggle('open');
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adhvit Nextgen Navbar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+  .navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1040; /* higher than most content */
+}
+    .navbar-brand img {
+      height: 32px;
+      margin-right: 8px;
     }
-</script>
-</header>
+    .btn-primary {
+      background: #647CFF;
+      border-radius: 32px;
+      font-weight: 600;
+      border:none;
+    }
+    .btn-primary:hover {
+      background: #57C54C;
+      color: #fff;
+    }
+    @media (max-width: 991px) {
+      .btn-primary { width: 100%; margin-top: 1rem; }
+    }
+    /* Custom menu spacing */
+    .navbar-nav .nav-link {
+      padding-right: 1rem;
+    }
+    /* Center nav and set gap on desktop */
+@media (min-width: 992px) {
+  .navbar-nav {
+    justify-content: center;
+    width: 100%;
+    gap: 24px;
+  }
+  .navbar-collapse {
+    justify-content: center;
+  }
+}
+@media (max-width: 991px) {
+  .navbar-nav {
+    gap: 0;
+  }
+}
+.demo-btn {
+  white-space: nowrap;
+  background: #ff8800;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+text-decoration: none;
+  padding: 0.7rem 2.1rem;
+  transition: background 0.18s, box-shadow 0.18s;
+  box-shadow: 0 1px 6px rgba(255,136,0,0.14);
+  letter-spacing: 0.01em;
+  display: inline-block; /* Prevent block wrapping */
+  vertical-align: middle;
+}
+.demo-btn:hover, .demo-btn:focus {
+  background: #ff7100;
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(255,136,0,0.18);
+}
+.nav-brand-name {
+font-size: 22px;
+  color: #0272cb;
+  font-weight: 600;
+  margin-left: 8px;
+  padding-bottom: 8px;
+  white-space: nowrap;
+  letter-spacing: 0px; /* optional for clean look */
+}
 
+  </style>
 </head>
 <body>
-   <!-- Hero Section -->
-<section class="hero">
-    <!-- Replace src with your main background image file -->
-    <div class="hero-content">
-        <h1>We provide IT solutions in healthcare sector</h1>
-        <p>At Adhvit Nextgen Solutions we provide Remote Patient Health Record Monitoring, app development and much more.</p>
-        <div class="hero-actions">
-            <a href="#" class="btn-orange">Request for demo</a>
-            <a href="#" class="btn-outline">Explore services</a>
-        </div>
-        <div class="hero-stats">
-            <div><span class="stat-number">50 Millions</span><br>Patients Served</div>
-            <div><span class="stat-number">10,000+</span><br>Medical Professionals</div>
-            <div><span class="stat-number">16+</span><br>Year of experience hospitals</div>
-            <div><span class="stat-number">8+</span><br>Countries</div>
-        </div>
-    </div>
-</section>
-
-<!-- About Us -->
-<section class="about">
-    <div class= "title-us">
-    <h2>About us</h2>
-    </div>
-    <p>We help healthcare organizations turn complex data into simple, valuable insights. With our expertise, we deliver solutions that improve efficiency, safety, and patient care. Our main product, SIRA HIMS, manages all hospital operations — from medical and financial to administrative and imaging services. It supports hospitals, clinics, and diagnostic centers while ensuring better quality, reduced errors, and cost control.</p>
-    <a href="#" class="about-arrow">
-        <!-- Add arrow icon here -->
-        →
+<nav class="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/mainlogo.png" alt="Adhvit nextgen Logo">
+      <span class="nav-brand-name">Adhvit Nextgen Solutions</span>
     </a>
-</section>
-
-<!-- Services -->
-<section class="services">
-    <h2>Our services</h2>
-    <div class="services-list">
-        <!-- Service 1 -->
-        <div class="service-card">
-            <!-- Icon Placeholder -->
-            
-            <h3>Customized App development</h3>
-            <p>WWe build tailored applications that simplify workflows, enhance flexibility, reduce security risks, and ensure reliable support. Our expertise spans web, mobile, desktop, data analytics, and AI-powered solutions, designed to meet unique business needs with efficiency and precision.</p>
-            <a href="#" class="link-orange">Know more</a>
-        </div>
-        <!-- Service 2 -->
-        <div class="service-card">
-            <img src="service-icon2.png" alt="Integrated Solutions icon">
-            <h3>Integrated Solutions</h3>
-            <p>SIRA applications integrate with third-party systems and medical equipment to enable secure, automated data flow with minimal effort. From labs and imaging devices or ERP tools like Tally and SAP BI, our APIs ensure efficiency, seamless data, sampler decisions, and strong vendor support.</p>
-            <a href="#" class="link-orange">Know more</a>
-        </div>
-        <!-- Service 3 -->
-        <div class="service-card">
-            <img src="service-icon3.png" alt="Mobile app development icon">
-            <h3>Mobile app development</h3>
-            <p>We build scalable iOS and Android apps that harness native features and ensure cross-platform consistency with tools like Xamarin and Ionic. Our services span consulting, business analysis, UI/UX design, native or hybrid development, and complete testing for reliable, high-quality apps.</p>
-            <a href="#" class="link-orange">Know more</a>
-        </div>
-        <!-- Service 4 -->
-        <div class="service-card">
-            <img src="service-icon4.png" alt="Data migration icon">
-            <h3>Data migration</h3>
-            <p>We simplify data migration by preparing, transforming, and securely transferring information between systems. From files, apps, and OS to relational and unstructured databases, data lakes, and datacenters, we deliver seamless migration, synchronization, and success.</p>
-            <a href="#" class="link-orange">Know more</a>
-        </div>
-      
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="serviceDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Service</a>
+          <ul class="dropdown-menu" aria-labelledby="serviceDropdown">
+            <li><a class="dropdown-item" href="#">Customized App Development</a></li>
+            <li><a class="dropdown-item" href="#">Integrated Solutions</a></li>
+            <li><a class="dropdown-item" href="#">Mobile App Development</a></li>
+            <li><a class="dropdown-item" href="#">Data Migration</a></li>
+            <li><a class="dropdown-item" href="#">Application Testing</a></li>
+            <li><a class="dropdown-item" href="#">IT-Infrastructure</a></li>
+            <li><a class="dropdown-item" href="#">Implementation, Training & Acceptance Support</a></li>
+            <li><a class="dropdown-item" href="#">Training for our Healthcare Solution</a></li>
+            <li><a class="dropdown-item" href="#">Website Development</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="projectDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">Project</a>
+          <ul class="dropdown-menu" aria-labelledby="projectDropdown">
+            <li><a class="dropdown-item" href="#">HMIS</a></li>
+            <li><a class="dropdown-item" href="#">Doc Management</a></li>
+            <li><a class="dropdown-item" href="#">Digital OPD/ICU</a></li>
+            <li><a class="dropdown-item" href="#">LIS/RIS</a></li>
+            <li><a class="dropdown-item" href="#">PACS</a></li>
+            <li><a class="dropdown-item" href="#">Material Management System</a></li>
+            <li><a class="dropdown-item" href="#">HRMS</a></li>
+            <li><a class="dropdown-item" href="#">Quality & Patient Safety</a></li>
+            <li><a class="dropdown-item" href="#">Tele Medicine</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#">Get in Touch</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Career</a></li>
+      </ul>
+      <a href="#" class="demo-btn">Request for Demo</a>
     </div>
-    <!-- Service slider navigation -->
-    <div class="services-nav">
-        <span class="nav-arrow-left">←</span>
-        <span class="nav-arrow-right">→</span>
-    </div>
-</section>
-
-<!-- Mini Services -->
-<section class="mini-services">
-    <div class="mini-service"><span>Safe, secure and compliant</span></div>
-    <div class="mini-service"><span>Contemporary and innovative</span></div>
-    <div class="mini-service"><span>Highly Comprehensive</span></div>
-    <div class="mini-service"><span>and perform with stability, scalability and quality</span></div>
-</section>
-
-<!-- Trusted By -->
-<section class="trusted">
-    <h2>Trusted by</h2>
-    <div class="trusted-logos">
-        <!-- Replace src with your actual logo files -->
-        <img src="trusted-logo1.png" alt="Tata Chemicals Ltd">
-        <img src="trusted-logo2.png" alt="Kolhapur Cancer Centre">
-        <img src="trusted-logo3.png" alt="Jupiter Hospital">
-        <img src="trusted-logo4.png" alt="Tata">
-        <img src="trusted-logo5.png" alt="Star Synergy">
-        <img src="trusted-logo6.png" alt="Netmeds">
-        <img src="trusted-logo7.png" alt="Sunmed Hospital">
-        <img src="trusted-logo8.png" alt="Christ Hospital">
-        <img src="trusted-logo9.png" alt="HealingWay">
-        <img src="trusted-logo10.png" alt="Shantatai Shanghvi Eye Institute">
-        <img src="trusted-logo11.png" alt="Sanjeevan Medical Centre">
-        <img src="trusted-logo12.png" alt="DY Patil Hospital">
-        <img src="trusted-logo13.png" alt="KIP">
-    </div>
-</section>
-
-<!-- Certifications (ISO) -->
-<section class="certifications">
-    <div class="cert-card">
-        <img src="cert-iso27001.png" alt="ISO 27001">
-    </div>
-    <div class="cert-card">
-        <img src="cert-iso9001.png" alt="ISO 9001">
-    </div>
-</section>
-
-<!-- Connect Us -->
-<section class="connect">
-    <h2>Connect us</h2>
-    <p>Let’s connect and build something great</p>
-    <form>
-        <input type="email" placeholder="Email address" required>
-        <button type="submit" class="btn-orange">Submit</button>
-    </form>
-</section>
-
-<!-- Footer -->
-<footer>
-    <div class="footer-main">
-        <div class="footer-col footer-brand">
-            <h3>Adhvit Nextgen Solutions</h3>
-            <p>Adhviit Innovations is a premium software devlopment company with a strong focus on delivering exceptional applications and creating innovative products</p>
-            <ul>
-                <li>0224 60883369</li>
-                <li>info@adhvitnextgen.com</li>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Quick Link</h4>
-            <ul>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact-us.html">Get in touch</a></li>
-                <li><a href="career.html">Career</a></li>
-                <li><a href="#">Terms of service</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Our Services</h4>
-            <ul>
-               <li><a href="customized-app-development.html">Customized mobile app</a></li>
-                <li><a href="mobile-app-dev.html">Mobile app development</a></li>
-                <li><a href="website-dev.html"> Web development</a></li>
-                <li><a href="integrated.html">Integrated solutions</a></li>
-                <li><a href="data-migration.html"> Data migration</a></li>
-                <li><a href="application-testing.html"> Application Testing</a></li>
-                <li><a href="ITA.html"> Implementation, Training and Acceptance Support</a></li>
-                <li><a href="train-for-healthcare.html">Training for Healthcare</a></li>
-            </ul>
-            </ul>
-        </div>
-        <div class="footer-col">
-            <h4>Project</h4>
-            <ul>
-                <li><a href="hims.html">HMIS</a></li>
-                <li><a href="doc-management.html">Document Management</a></li>
-                <li><a href="digital-opd-icu.html">Digital OPD/ICU</a></li>
-                <li><a href="RIS-LIS.html">LIS/ RIS</a></li>
-                <li><a href="pac.html">PACS</a></li>
-                <li><a href="material-management-system.html">Material Management system</a></li>
-                <li><a href="hrms.html">HRMS</a></li>
-                <li><a href="quality-management-system.html">Quality and patient safety</a></li>
-                <li><a href="telemedicine.html">Tele Medicine</a></li>
-            </ul>
-        </div>
-        <div class="footer-col footer-contact">
-            <h4>Mumbai</h4>
-            <p>808, A Wing, Centrum Business Square, Road No. 16, Wagale Estate, Thane(W)-400604, Mumbai, India.</p>
-            <h4>Hyderabad</h4>
-            <p>1st Floor,Khaitar House, Rajivgandhi Nagar, Kukatpally, Hyderabad-500 072. Telangana.</p>
-            <h4>UAE</h4>
-            <p>Dubai Silicon Oasis, DDP, Buliding A2, Dubai,United Arab Emirates</p>
-            <h4>Africa</h4>
-            <p>604, 6th Floor,Kimathi Street Nairobi,Kenya</p>
-        </div>
-    </div>
-    <div class="footer-bottom">
-        <small>© 2023 Copyright <span class="text-orange">Adhvit Nextgen Solutions</span>, All Rights Reserved</small>
-    </div>
-</footer>
+  </div>
+</nav>
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
